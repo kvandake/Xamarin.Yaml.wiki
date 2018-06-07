@@ -1,3 +1,3 @@
 Welcome to the Xamarin.Yaml wiki!
-* Yaml.Parser
+* [Yaml.Parser](https://github.com/kvandake/Xamarin.Yaml/wiki/Yaml.Parser);
 * [Yaml.Localization](https://github.com/kvandake/Xamarin.Yaml/wiki/Yaml.Localization);
