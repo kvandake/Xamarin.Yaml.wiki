@@ -12,7 +12,7 @@ Features:
 - Support **Embedded Resources**.
 
 ## Sample
-[Sample project](Samples/Localization/Basic)
+[Sample project](../Samples/Localization/Basic)
 ![screen](docs/screen.png)
 
 ## Yaml as the foundation
