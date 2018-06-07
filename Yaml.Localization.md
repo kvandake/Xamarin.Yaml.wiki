@@ -13,7 +13,7 @@ Features:
 
 ## Sample
 [Sample project](../tree/master/Samples/Localization/Basic)
-![screen](../tree/master/docs/screen.png)
+![screen](https://raw.githubusercontent.com/kvandake/Xamarin.Yaml/master/docs/screen.png)
 
 ## Yaml as the foundation
 [Yaml website](http://www.yaml.org/)
