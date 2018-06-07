@@ -13,7 +13,7 @@ Features:
 
 ## Sample
 [Sample project](../tree/master/Samples/Localization/Basic)
-![screen](docs/screen.png)
+![screen](../tree/master/docs/screen.png)
 
 ## Yaml as the foundation
 [Yaml website](http://www.yaml.org/)
@@ -75,7 +75,7 @@ To use, simply reference the nuget package in each of your platform projects.
 ## Setup
 
 ### Embedded resources from Assembly
-[AssemblyContentConfig.cs](Yaml.Localization/Configs/AssemblyContentConfig.cs)
+[AssemblyContentConfig.cs](../tree/master/Yaml.Localization/Configs/AssemblyContentConfig.cs)
 ```cs
 var assembly = this.GetType().GetTypeInfo().Assembly;
 var assemblyConfig = new AssemblyContentConfig(assembly)
@@ -87,11 +87,11 @@ I18N.Initialize(assemblyConfig);
 
 ### Remote resources
 
-[RemoteContentConfig.cs](Yaml.Localization/Configs/RemoteContentConfig.cs)
+[RemoteContentConfig.cs](../tree/master/Yaml.Localization/Configs/RemoteContentConfig.cs)
 
 #### Offline mode is supported
 
-[OfflineContentConfig.cs](Yaml.Localization/Configs/OfflineContentConfig.cs)
+[OfflineContentConfig.cs](../tree/master/Yaml.Localization/Configs/OfflineContentConfig.cs)
 
 - ##### Embedded resource
 ```cs
@@ -114,7 +114,7 @@ I18N.Initialize(remoteConfig, offlineConfig);
 
 ### Additional settings
 All config files includes this properties:
-* **[ParserConfig](Yaml.Parser/ParserConfig.cs)** - Optional;
+* **[ParserConfig](../tree/master/Yaml.Parser/ParserConfig.cs)** - Optional;
 * **Logger** - Action to output traces.
 
 ## Using
